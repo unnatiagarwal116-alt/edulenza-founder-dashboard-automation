@@ -203,7 +203,7 @@
     },
     {
       "parameters": {
-        "sendTo": "unnati.agarwal116@gmail.com",
+        "sendTo": "founder@example.com",
         "subject": "Daily Edulenza Founder Dashboard Briefing",
         "emailType": "text",
         "message": "={{ $json.content.parts[0].text.replace(/\\*\\*/g, '').replace(/\\\\n/g, '\\n') }}",
